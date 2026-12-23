@@ -1,1 +1,38 @@
-
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Fleet-LM – Dark style mockup</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:#0b0b0f;color:#e7e7ea;display:flex;min-height:100vh}
+.rail{width:64px;background:#111116;border-right:1px solid #1d1d24;display:flex;flex-direction:column;align-items:center;padding:16px 0;gap:10px}
+.rail .lg{color:#e30613;font-weight:800;font-size:18px;margin-bottom:12px;text-shadow:0 0 10px #e3061388}
+.rail button{width:42px;height:42px;border-radius:12px;border:0;background:transparent;color:#8b8b95;font-size:18px;cursor:pointer}
+.rail button.on{background:#1f1f27;color:#fff;box-shadow:inset 0 0 0 1px #2c2c36}
+.hero{width:300px;margin:16px;border-radius:26px;overflow:hidden;position:relative;background:linear-gradient(180deg,#4f5bd5 0%,#8a6fd8 35%,#e29bb0 62%,#f7c59f 78%,#9ad4e6 86%,#f3d6a4 100%);padding:26px;display:flex;flex-direction:column}
+.hero h1{font-size:56px;margin:0;color:#fff;letter-spacing:-2px}.hero small{color:#ffffffcc}
+.hero .q{margin-top:18px;background:#1b1b2bcc;border-radius:16px;padding:14px;color:#fff;font-size:13px}.hero .q b{display:block;font-size:15px;margin-top:4px}
+.sun{position:absolute;left:46px;bottom:200px;width:54px;height:54px;border-radius:50%;background:#ffd36b;box-shadow:0 0 40px #ffd36b}
+.boat{position:absolute;right:40px;bottom:180px;font-size:46px}
+.sea{position:absolute;left:0;right:0;bottom:110px;height:40px;background:repeating-linear-gradient(90deg,#7cc6e0 0 30px,#a6dceb 30px 60px);border-radius:50% 50% 0 0/20px 20px 0 0}
+.sand{position:absolute;left:0;right:0;bottom:0;height:110px;background:#f2d3a0}
+main{flex:1;padding:16px 20px 16px 4px}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.top h2{margin:0;font-size:22px}
+.pills{display:flex;gap:8px}.pill{background:#17171d;border:1px solid #26262f;color:#cfcfd6;border-radius:999px;padding:7px 14px;font-size:13px}.pill.on{background:#fff;color:#111}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.c{background:#15151b;border:1px solid #23232b;border-radius:20px;padding:18px;display:flex;justify-content:space-between;align-items:center;min-height:120px}
+.c h3{margin:0 0 4px;font-size:17px}.c .mu{color:#8b8b95;font-size:12px}.c .sub{margin-top:14px;font-size:13px;color:#b9b9c2}
+.ring{--p:40;--c:#ff6b6b;width:54px;height:54px;border-radius:50%;background:conic-gradient(var(--c) calc(var(--p)*1%),#2a2a33 0);display:grid;place-items:center;font-size:11px;font-weight:700}
+.ring span{width:42px;height:42px;border-radius:50%;background:#15151b;display:grid;place-items:center}
+.tag{display:inline-block;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:700;color:#fff}
+.bar{margin-top:14px;display:flex;gap:8px;background:#15151b;border:1px solid #23232b;border-radius:18px;padding:10px}
+.bar span{background:#1f1f27;border-radius:10px;padding:8px 14px;font-size:13px;color:#cfcfd6}
+</style></head><body>
+<nav class="rail"><div class="lg">b</div><button class="on">👤</button><button>📈</button><button>🗺️</button><button>💰</button><button>🚫</button><button>📉</button><button>🧾</button><button>📢</button></nav>
+<aside class="hero"><h1>Dec</h1><small>8 days left in the month</small><div class="q">Target of the month<b>120 new stars · 87 so far</b></div><div class="sun"></div><div class="boat">⛵</div><div class="sea"></div><div class="sand"></div></aside>
+<main><div class="top"><h2>All Contractors</h2><div class="pills"><span class="pill on">Dec 2026</span><span class="pill">⟳ Refresh</span><span class="pill">🌐 العربية</span></div></div>
+<div class="grid">
+<div class="c"><div><h3>New Stars</h3><div class="mu">Contractor ACQ</div><div class="sub">1,856 of 2,080 total</div></div><div class="ring" style="--p:89;--c:#22c55e"><span>89%</span></div></div>
+<div class="c"><div><h3>Reactivate</h3><div class="mu">Contractor ACQ</div><div class="sub">222 stars</div></div><span class="tag" style="background:#3b82f6">+18</span></div>
+<div class="c"><div><h3>Absences replied</h3><div class="mu">Office replies</div><div class="sub">64 of 80 with a reason</div></div><div class="ring" style="--p:80;--c:#f97316"><span>80%</span></div></div>
+<div class="c"><div><h3>No answer</h3><div class="mu">Absences</div><div class="sub">12 stars this week</div></div><span class="tag" style="background:#ec4899">12</span></div>
+<div class="c"><div><h3>Daily Shortage</h3><div class="mu">Today</div><div class="sub">9 hubs short</div></div><div class="ring" style="--p:25;--c:#ef4444"><span>25%</span></div></div>
+<div class="c"><div><h3>Hubs</h3><div class="mu">Schema &amp; Location</div><div class="sub">67 hubs · 4 areas</div></div><span class="tag" style="background:#16a34a">67</span></div>
+</div><div class="bar"><span>Cairo</span><span>Alex</span><span>Delta</span><span>Upper</span></div></main>
+</body></html>
