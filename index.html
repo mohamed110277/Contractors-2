@@ -958,7 +958,7 @@ function gmToggle(){const w=$('gmw');gmDraw();w.classList.toggle('open')}functio
 document.addEventListener('click',gmClose);document.addEventListener('keydown',e=>{if(e.key=='Escape')gmClose()});gmDraw();
 
 // ===== auto-update: when a new version is uploaded, open pages reload by themselves =====
-const BUILD='2026-12-23b';
+const BUILD='2026-12-23c';
 setInterval(()=>{if(document.hidden)return;fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=(v||'').trim();if(v&&/^\d{4}-/.test(v)&&v!==BUILD&&!(document.activeElement&&/INPUT|TEXTAREA/.test(document.activeElement.tagName)))location.reload()}).catch(()=>{})},5*60000);
 </script><script>
 // ===== v7-10: Monthly summary (7), overdue reasons badge (8), clickable KPIs (9), compare with last month (10) =====
@@ -1149,7 +1149,7 @@ body.thD .rg{background:conic-gradient(var(--c) calc(var(--p)*1%),#2a2a33 0)}.rg
  {const _t=tab;tab=function(n){if(n==0){const r=_t.call(this,-1);$('v0').style.display='';$('t0').className='on';$('note').style.display='none';CUR=0;
    try{if(!ABS)loadAbs()}catch(_){}try{if(!SHORT[7].d)loadShort(7)}catch(_){}try{if(!SCH)loadSchema()}catch(_){}rHome();return r}
    $('v0').style.display='none';$('t0').className='';return _t.apply(this,arguments)}}
- const hook=(name)=>{const o=window[name];if(typeof o!='function')return;window[name]=function(){const r=o.apply(this,arguments);try{if(CUR==0){if(name=='rShort'||name=='r4'){/* keep home visible */['v7','v4'].forEach(x=>$(x)&&($(x).style.display='none'));}rHome()}}catch(_){}return r}};
+ const hook=(name)=>{const o=window[name];if(typeof o!='function')return;window[name]=function(){const r=o.apply(this,arguments);try{if(CUR==0){rHome()}}catch(_){}return r}};
  ['r1','rAbs','rShort','r4','applyLang'].forEach(hook);r1=window.r1;rAbs=window.rAbs;rShort=window.rShort;r4=window.r4;applyLang=window.applyLang;
  {const _s=start;start=function(u){const r=_s.apply(this,arguments);if(!U.view)setTimeout(()=>tab(0),0);return r}}
  if(typeof U!='undefined'&&U&&!U.view)tab(0);
